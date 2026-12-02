@@ -70,7 +70,7 @@ export default function SkuWizard() {
           </div>
           <div className="h-2 bg-dark-800 rounded-full overflow-hidden">
             <div
-              className="h-full bg-gradient-to-r from-helio-600 to-helio-400 rounded-full transition-all duration-500"
+              className="h-full bg-linear-to-r from-helio-600 to-helio-400 rounded-full transition-all duration-500"
               style={{ width: `${progress}%` }}
             />
           </div>
@@ -104,7 +104,7 @@ export default function SkuWizard() {
         {/* Questions Card */}
         <div className="bg-dark-800/50 rounded-2xl border border-white/5 p-6 sm:p-8 animate-fade-in">
           <div className="flex items-center gap-4 mb-8 pb-6 border-b border-white/10">
-            <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-helio-500 to-azure-500 flex items-center justify-center text-white text-xl font-bold">
+            <div className="w-12 h-12 rounded-xl bg-linear-to-br from-helio-500 to-azure-500 flex items-center justify-center text-white text-xl font-bold">
               {currentStep + 1}
             </div>
             <div>
@@ -146,7 +146,7 @@ export default function SkuWizard() {
                           <div className="flex items-center gap-2">
                             <span className="font-medium text-white">{option.label}</span>
                             {option.badge && (
-                              <span className={`px-2 py-0.5 text-xs font-semibold rounded ${
+                              <span className={`px-2 py-0.5 text-xs font-semibold rounded-sm ${
                                 option.badge === 'Basic' ? 'bg-green-500/20 text-green-400' :
                                 option.badge === 'Standard' ? 'bg-yellow-500/20 text-yellow-400' :
                                 'bg-pink-500/20 text-pink-400'
@@ -179,7 +179,7 @@ export default function SkuWizard() {
                           type="checkbox"
                           checked={(answers[question.id] || []).includes(option.value)}
                           onChange={(e) => handleCheckbox(question.id, option.value, e.target.checked)}
-                          className="w-4 h-4 text-helio-500 rounded focus:ring-helio-500 focus:ring-offset-dark-900"
+                          className="w-4 h-4 text-helio-500 rounded-sm focus:ring-helio-500 focus:ring-offset-dark-900"
                         />
                         <div>
                           <span className="font-medium text-white">{option.label}</span>
@@ -214,7 +214,7 @@ export default function SkuWizard() {
 
             <button
               onClick={nextStep}
-              className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-helio-600 to-helio-500 hover:from-helio-500 hover:to-helio-400 text-white font-medium rounded-xl transition-all shadow-lg shadow-helio-500/20"
+              className="flex items-center gap-2 px-6 py-3 bg-linear-to-r from-helio-600 to-helio-500 hover:from-helio-500 hover:to-helio-400 text-white font-medium rounded-xl transition-all shadow-lg shadow-helio-500/20"
             >
               {currentStep === sections.length - 1 ? 'Generate Results' : 'Continue'}
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">

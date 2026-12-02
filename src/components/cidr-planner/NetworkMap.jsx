@@ -49,19 +49,19 @@ export default function NetworkMap({ plan }) {
         </div>
         <div className="flex items-center gap-4 mt-3 text-xs">
           <div className="flex items-center gap-2">
-            <div className="w-3 h-3 rounded bg-helio-600"></div>
+            <div className="w-3 h-3 rounded-sm bg-helio-600"></div>
             <span className="text-gray-400">Hub</span>
           </div>
           <div className="flex items-center gap-2">
-            <div className="w-3 h-3 rounded bg-blue-600"></div>
+            <div className="w-3 h-3 rounded-sm bg-blue-600"></div>
             <span className="text-gray-400">Spokes</span>
           </div>
           <div className="flex items-center gap-2">
-            <div className="w-3 h-3 rounded bg-green-600/30 border border-green-500/50"></div>
+            <div className="w-3 h-3 rounded-sm bg-green-600/30 border border-green-500/50"></div>
             <span className="text-gray-400">Reserved Growth</span>
           </div>
           <div className="flex items-center gap-2">
-            <div className="w-3 h-3 rounded bg-dark-900"></div>
+            <div className="w-3 h-3 rounded-sm bg-dark-900"></div>
             <span className="text-gray-400">Free</span>
           </div>
         </div>
@@ -119,7 +119,7 @@ export default function NetworkMap({ plan }) {
               </div>
             </div>
             <div className="text-right">
-              <span className="px-2 py-1 text-xs bg-blue-500/20 text-blue-300 rounded">
+              <span className="px-2 py-1 text-xs bg-blue-500/20 text-blue-300 rounded-sm">
                 {spoke.workloadType}
               </span>
               <p className="text-xs text-gray-500 mt-1">{spoke.remainingPercent}% free</p>
