@@ -216,7 +216,7 @@ export default function NetworkPlanner() {
                       type="checkbox"
                       checked={config.hubServices.includes(key)}
                       onChange={() => toggleHubService(key)}
-                      className="w-4 h-4 text-helio-500 rounded focus:ring-helio-500"
+                      className="w-4 h-4 text-helio-500 rounded-sm focus:ring-helio-500"
                     />
                     <div className="flex-1 min-w-0">
                       <p className="text-sm font-medium text-white truncate">{service.name}</p>
@@ -249,7 +249,7 @@ export default function NetworkPlanner() {
                         type="text"
                         value={spoke.name}
                         onChange={(e) => updateSpoke(spoke.id, 'name', e.target.value)}
-                        className="flex-1 px-3 py-2 bg-dark-900/50 border border-white/10 rounded-lg text-white text-sm focus:outline-none focus:border-helio-500"
+                        className="flex-1 px-3 py-2 bg-dark-900/50 border border-white/10 rounded-lg text-white text-sm focus:outline-hidden focus:border-helio-500"
                         placeholder="Spoke name"
                       />
                       <button
@@ -265,7 +265,7 @@ export default function NetworkPlanner() {
                       <select
                         value={spoke.prefix}
                         onChange={(e) => updateSpoke(spoke.id, 'prefix', parseInt(e.target.value))}
-                        className="px-3 py-2 bg-dark-900/50 border border-white/10 rounded-lg text-white text-sm focus:outline-none focus:border-helio-500"
+                        className="px-3 py-2 bg-dark-900/50 border border-white/10 rounded-lg text-white text-sm focus:outline-hidden focus:border-helio-500"
                       >
                         {SPOKE_PREFIX_OPTIONS.map(opt => (
                           <option key={opt.value} value={opt.value}>/{opt.value}</option>
@@ -274,7 +274,7 @@ export default function NetworkPlanner() {
                       <select
                         value={spoke.workloadType}
                         onChange={(e) => updateSpoke(spoke.id, 'workloadType', e.target.value)}
-                        className="px-3 py-2 bg-dark-900/50 border border-white/10 rounded-lg text-white text-sm focus:outline-none focus:border-helio-500"
+                        className="px-3 py-2 bg-dark-900/50 border border-white/10 rounded-lg text-white text-sm focus:outline-hidden focus:border-helio-500"
                       >
                         {WORKLOAD_TYPES.map(type => (
                           <option key={type.id} value={type.id}>{type.name}</option>

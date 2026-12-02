@@ -92,7 +92,7 @@ export default function Contact() {
             </div>
 
             {/* Services */}
-            <div className="p-6 bg-gradient-to-br from-helio-600/10 to-purple-900/10 rounded-xl border border-helio-500/20">
+            <div className="p-6 bg-linear-to-br from-helio-600/10 to-purple-900/10 rounded-xl border border-helio-500/20">
               <h3 className="text-lg font-semibold text-white mb-4">Expertise</h3>
               <div className="flex flex-wrap gap-2">
                 {['Azure Landing Zones', 'Terraform/IaC', 'Kubernetes', 'Cloud Architecture', 'DevOps', 'Security'].map((skill) => (
@@ -143,7 +143,7 @@ export default function Contact() {
                       required
                       value={formData.name}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors"
+                      className="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-hidden focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors"
                       placeholder="Your name"
                     />
                   </div>
@@ -158,7 +158,7 @@ export default function Contact() {
                       required
                       value={formData.email}
                       onChange={handleChange}
-                      className="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors"
+                      className="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-hidden focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors"
                       placeholder="you@company.com"
                     />
                   </div>
@@ -174,7 +174,7 @@ export default function Contact() {
                     name="company"
                     value={formData.company}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors"
+                    className="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-hidden focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors"
                     placeholder="Your company"
                   />
                 </div>
@@ -190,14 +190,14 @@ export default function Contact() {
                     rows={5}
                     value={formData.message}
                     onChange={handleChange}
-                    className="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors resize-none"
+                    className="w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-hidden focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors resize-none"
                     placeholder="Tell me about your project..."
                   />
                 </div>
 
                 <button
                   type="submit"
-                  className="w-full px-6 py-4 bg-gradient-to-r from-helio-600 to-helio-500 hover:from-helio-500 hover:to-helio-400 text-white font-semibold rounded-xl transition-all shadow-lg shadow-helio-600/20 hover:shadow-helio-500/30"
+                  className="w-full px-6 py-4 bg-linear-to-r from-helio-600 to-helio-500 hover:from-helio-500 hover:to-helio-400 text-white font-semibold rounded-xl transition-all shadow-lg shadow-helio-600/20 hover:shadow-helio-500/30"
                 >
                   Send Message
                   <svg className="inline-block ml-2 w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">

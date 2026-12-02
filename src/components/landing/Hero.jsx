@@ -33,7 +33,7 @@ export default function Hero({ onStartTools, onSelectTool }) {
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <button
               onClick={onStartTools}
-              className="group w-full sm:w-auto px-8 py-4 text-lg font-semibold text-white bg-gradient-to-r from-helio-600 to-helio-500 hover:from-helio-500 hover:to-helio-400 rounded-xl transition-all duration-200 shadow-lg shadow-helio-600/30 hover:shadow-helio-500/50"
+              className="group w-full sm:w-auto px-8 py-4 text-lg font-semibold text-white bg-linear-to-r from-helio-600 to-helio-500 hover:from-helio-500 hover:to-helio-400 rounded-xl transition-all duration-200 shadow-lg shadow-helio-600/30 hover:shadow-helio-500/50"
             >
               Start Planning
               <svg className="inline-block ml-2 w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -108,7 +108,7 @@ export default function Hero({ onStartTools, onSelectTool }) {
 
                 {/* Preview Image */}
         <div className="mt-16 relative">
-          <div className="absolute inset-0 bg-gradient-to-t from-dark-950 via-transparent to-transparent z-10"></div>
+          <div className="absolute inset-0 bg-linear-to-t from-dark-950 via-transparent to-transparent z-10"></div>
           <div className="gradient-border rounded-xl overflow-hidden glow">
             <div className="bg-dark-800 p-6 rounded-xl">
               <div className="flex items-center gap-2 mb-4">

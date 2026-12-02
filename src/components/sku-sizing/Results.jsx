@@ -34,7 +34,7 @@ export default function Results({ answers, onBack, onRestart }) {
         </div>
 
         {/* Cost Summary */}
-        <div className="bg-gradient-to-br from-helio-600/10 to-helio-400/10 rounded-2xl border border-helio-500/20 p-6 mb-8">
+        <div className="bg-linear-to-br from-helio-600/10 to-helio-400/10 rounded-2xl border border-helio-500/20 p-6 mb-8">
           <div className="flex items-center gap-3 mb-4">
             <div className="w-10 h-10 rounded-lg bg-helio-600/20 flex items-center justify-center">
               <svg className="w-5 h-5 text-helio-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -166,7 +166,7 @@ export default function Results({ answers, onBack, onRestart }) {
         </div>
 
         {/* CTA */}
-        <div className="bg-gradient-to-br from-helio-600/20 to-purple-900/20 rounded-2xl border border-helio-500/20 p-8 text-center mb-8">
+        <div className="bg-linear-to-br from-helio-600/20 to-purple-900/20 rounded-2xl border border-helio-500/20 p-8 text-center mb-8">
           <h3 className="text-xl font-semibold text-white mb-2">Need Help Implementing?</h3>
           <p className="text-gray-400 mb-6">
             I can help you deploy and optimize your Azure landing zone infrastructure.
@@ -229,7 +229,7 @@ function ConfigCard({ icon, title, items }) {
   return (
     <div className="bg-dark-800/50 rounded-2xl border border-white/5 p-6">
       <div className="flex items-center gap-3 mb-6">
-        <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-helio-600/20 to-helio-400/20 flex items-center justify-center text-helio-400">
+        <div className="w-12 h-12 rounded-xl bg-linear-to-br from-helio-600/20 to-helio-400/20 flex items-center justify-center text-helio-400">
           {icon}
         </div>
         <h3 className="text-xl font-semibold text-white">{title}</h3>
@@ -241,7 +241,7 @@ function ConfigCard({ icon, title, items }) {
             <div className="flex items-center gap-2">
               <p className="font-medium text-white">{item.value}</p>
               {item.badge && (
-                <span className={`px-2 py-0.5 text-xs font-semibold rounded ${
+                <span className={`px-2 py-0.5 text-xs font-semibold rounded-sm ${
                   item.badge === 'Basic' ? 'bg-green-500/20 text-green-400' :
                   item.badge === 'Standard' ? 'bg-yellow-500/20 text-yellow-400' :
                   'bg-pink-500/20 text-pink-400'

@@ -1,8 +1,14 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+@config "../tailwind.config.js";
 
 @layer base {
+  /* Tailwind v4 preflight resets buttons to cursor: default; keep v3 behavior */
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
   html {
     scroll-behavior: smooth;
   }
@@ -14,7 +20,7 @@
 
 @layer components {
   .gradient-text {
-    @apply bg-gradient-to-r from-helio-400 via-helio-500 to-purple-400 bg-clip-text text-transparent;
+    @apply bg-linear-to-r from-helio-400 via-helio-500 to-purple-400 bg-clip-text text-transparent;
   }
 
   .gradient-border {
@@ -48,11 +54,11 @@
   }
 
   .input-field {
-    @apply w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-none focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors;
+    @apply w-full px-4 py-3 bg-dark-900/50 border border-white/10 rounded-xl text-white placeholder-gray-500 focus:outline-hidden focus:border-helio-500 focus:ring-1 focus:ring-helio-500 transition-colors;
   }
 
   .btn-primary {
-    @apply px-6 py-3 bg-gradient-to-r from-helio-600 to-helio-500 hover:from-helio-500 hover:to-helio-400 text-white font-semibold rounded-xl transition-all shadow-lg shadow-helio-600/20;
+    @apply px-6 py-3 bg-linear-to-r from-helio-600 to-helio-500 hover:from-helio-500 hover:to-helio-400 text-white font-semibold rounded-xl transition-all shadow-lg shadow-helio-600/20;
   }
 
   .btn-secondary {

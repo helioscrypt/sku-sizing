@@ -70,7 +70,7 @@ export default function Features() {
               key={index}
               className="group p-6 bg-dark-800/50 rounded-xl border border-white/5 hover:border-helio-500/30 transition-all duration-300 hover:shadow-lg hover:shadow-helio-600/10 w-full md:w-[calc(50%-12px)] lg:w-[calc(25%-18px)]"
             >
-              <div className="w-12 h-12 rounded-lg bg-gradient-to-br from-helio-600/20 to-helio-400/20 flex items-center justify-center text-helio-400 mb-4 group-hover:scale-110 transition-transform">
+              <div className="w-12 h-12 rounded-lg bg-linear-to-br from-helio-600/20 to-helio-400/20 flex items-center justify-center text-helio-400 mb-4 group-hover:scale-110 transition-transform">
                 {feature.icon}
               </div>
               <h3 className="text-lg font-semibold text-white mb-2">{feature.title}</h3>
@@ -79,7 +79,7 @@ export default function Features() {
                 {feature.skus.map((sku, i) => (
                   <span
                     key={i}
-                    className="px-2 py-1 text-xs font-medium rounded bg-white/5 text-gray-300"
+                    className="px-2 py-1 text-xs font-medium rounded-sm bg-white/5 text-gray-300"
                   >
                     {sku}
                   </span>
